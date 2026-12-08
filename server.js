@@ -101,5 +101,5 @@ app.get('/', (_req, res) => {
 });
 
 app.listen(PORT, '0.0.0.0', () => {
-  console.log(\`PostgreSQL test app listening on port \${PORT}\`);
+  console.log('Test app listening on port ' + PORT);
 });
